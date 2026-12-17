@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+<defs>
+ <radialGradient id="sphere" cx=".28" cy=".23" r=".86"><stop stop-color="#f7fcff"/><stop offset=".25" stop-color="#aee9ff"/><stop offset=".56" stop-color="#448fe1"/><stop offset=".85" stop-color="#10429c"/><stop offset="1" stop-color="#b3ddff"/></radialGradient>
+ <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f8ff"/><stop offset=".32" stop-color="#fff"/><stop offset=".52" stop-color="#75b6f1"/><stop offset=".72" stop-color="#0b408c"/><stop offset="1" stop-color="#d7f5ff"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#73c7f5"/><stop offset=".7" stop-color="#1550a7"/><stop offset="1" stop-color="#d5efff"/></linearGradient>
+</defs>
+<circle cx="249" cy="194" r="137" fill="url(#sphere)" stroke="#d7f3ff" stroke-width="1.6"/>
+<g transform="rotate(-30 249 194)"><ellipse cx="249" cy="194" rx="214" ry="66" stroke="#123f8a" stroke-width="14" opacity=".35"/><ellipse cx="249" cy="194" rx="214" ry="66" stroke="url(#edge)" stroke-width="10"/><ellipse cx="249" cy="194" rx="214" ry="66" stroke="#dff8ff" stroke-width="1.5"/></g>
+<path d="M249 44Q269 160 390 194Q274 218 249 344Q219 223 109 194Q226 163 249 44Z" fill="url(#chrome)" stroke="#e0f7ff" stroke-width="1.7"/>
+<path d="M249 44V194H390Q269 160 249 44ZM249 194V344Q219 223 109 194Z" fill="#d9f2ff" opacity=".25"/>
+<circle cx="249" cy="194" r="9" fill="#fff"/>
+<g stroke="#d9f5ff" stroke-width="1.4"><path d="M76 69v26m-13-13h26M404 298v30m-15-15h30M403 48v18m-9-9h18"/><circle cx="101" cy="281" r="3"/><circle cx="367" cy="84" r="3"/></g>
+<path d="M95 307Q102 337 132 344Q102 350 95 379Q88 350 58 344Q88 337 95 307Z" fill="url(#chrome)"/>
+<g transform="rotate(9 390 106)"><rect x="329" y="92" width="122" height="28" rx="5" fill="#b9dfff" fill-opacity=".2" stroke="#c9e8ff"/><text x="390" y="109" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" fill="#fff">SMART / 2000</text></g>
+</svg>

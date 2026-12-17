@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" fill="none">
+<defs>
+ <linearGradient id="frame" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".21" stop-color="#caedfc"/><stop offset=".5" stop-color="#84b7da"/><stop offset=".67" stop-color="#effaff"/><stop offset="1" stop-color="#6696bf"/></linearGradient>
+ <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#e9fbff"/><stop offset=".44" stop-color="#a2d7ed"/><stop offset=".5" stop-color="#7bb7db"/><stop offset="1" stop-color="#c8eaff"/></linearGradient>
+ <linearGradient id="sky" x2=".25" y2="1"><stop stop-color="#49b9e7"/><stop offset="1" stop-color="#e4fbff"/></linearGradient>
+ <linearGradient id="disc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#73a2c7"/><stop offset=".32" stop-color="#e4fcff"/><stop offset=".46" stop-color="#a6cadf"/><stop offset=".6" stop-color="#286fae"/><stop offset=".76" stop-color="#fff"/><stop offset="1" stop-color="#83cbdb"/></linearGradient>
+ <linearGradient id="bed" x2=".9" y2="1"><stop stop-color="#8cdcf4"/><stop offset="1" stop-color="#0873b9"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" stroke="#fff" stroke-opacity=".5"/></pattern>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#164e7a" flood-opacity=".24"/></filter>
+</defs>
+<g transform="translate(56 43)"><circle cx="167" cy="156" r="140" fill="#def6ff" fill-opacity=".45" stroke="#fff" stroke-width="2"/><ellipse cx="167" cy="156" rx="185" ry="61" transform="rotate(-27 167 156)" stroke="#f5fdff" stroke-width="4"/></g>
+<path d="M65 65v30m-15-15h30M415 103v24m-12-12h24M29 275v20m-10-10h20" stroke="#fff" stroke-width="2"/>
+<g transform="translate(15 44) rotate(-8 55 58)" filter="url(#sh)"><circle cx="55" cy="58" r="53" fill="url(#disc)" stroke="#fff" stroke-width="2"/><circle cx="55" cy="58" r="33" stroke="#fff" opacity=".7"/><circle cx="55" cy="58" r="10" fill="#3588bd" stroke="#eafaff" stroke-width="3"/><path d="M55 5 66 47 108 58 66 69 55 111 44 69 2 58 44 47Z" fill="#fff" opacity=".23"/></g>
+<g transform="translate(91 71) rotate(3 167 129)" filter="url(#sh)">
+ <rect width="334" height="258" rx="9" fill="url(#frame)" stroke="#245b85" stroke-width="1.5"/><rect x="3" y="3" width="328" height="252" rx="7" stroke="white" stroke-width="1.5"/>
+ <path d="M8 4h318q4 0 4 5v28H4V9q0-5 4-5Z" fill="url(#bar)" stroke="#6094ba"/>
+ <rect x="14" y="11" width="15" height="15" rx="3" fill="#fff" stroke="#5486ad"/><path d="m17 19 4-5 5 5m-8 0v5h6v-5" stroke="#1664a7" stroke-width="1.4"/>
+ <text x="37" y="23" fill="#123e66" font-family="monospace" font-weight="bold" font-size="12">my_space.jpg</text><text x="319" y="23" text-anchor="end" fill="#2c5b7f" font-family="monospace" font-size="9">PREVIEW</text>
+ <rect x="13" y="46" width="308" height="198" rx="3" fill="url(#sky)" stroke="#4c7c9f" stroke-width="1.4"/>
+ <rect x="14" y="47" width="306" height="196" fill="url(#grid)"/>
+ <path d="M31 82q8-15 18-5 12-20 25-4 13 0 17 10Z M239 74q9-13 18-4 10-14 23 0 9 0 13 7Z" fill="white" opacity=".8"/>
+ <!-- Isometric home, an original decorative illustration -->
+ <path d="m62 174 122-68 108 60-123 69Z" fill="#8caec2" stroke="#396f96" stroke-width="1.5"/>
+ <path d="m62 164 122-68 108 60-123 69Z" fill="#d9e9e9" stroke="#396f96" stroke-width="1.5"/>
+ <path d="M62 164V89l122-68v75Z" fill="#e9f9ff" stroke="#386e96" stroke-width="1.5"/>
+ <path d="M184 21v75l108 60V81Z" fill="#a9d3ed" stroke="#386e96" stroke-width="1.5"/>
+ <path d="m81 92 55-30v46l-55 30Z" fill="#80cbea" stroke="#4a86ad" stroke-width="2"/><path d="m107 78 0 46m-26-9 55-30" stroke="#eaf9ff" stroke-width="3"/>
+ <path d="m199 56 56 31v42l-56-31Z" fill="#f5fcff" stroke="#5e9cc4"/><path d="m227 72 0 42m-28-37 56 31" stroke="#91bfdc" stroke-width="2"/>
+ <!-- bed -->
+ <path d="m91 149 54-30 72 40-54 31Z" fill="#f4fcff" stroke="#315f86"/><path d="M91 149v13l72 40v-12Z" fill="#679dc2" stroke="#315f86"/><path d="m163 190 54-31v13l-54 30Z" fill="#477fb0" stroke="#315f86"/><path d="m112 161 54-30 51 28-54 31Z" fill="url(#bed)" stroke="#37719d"/><path d="m97 148 34-19 22 12-34 19Z" fill="white" stroke="#91b6cf"/>
+ <!-- desk -->
+ <path d="m221 136 34-19 30 17-34 19Z" fill="#f3f8fc" stroke="#416f90"/><path d="M224 139v23m26-10v22m32-38v23" stroke="#467b9d" stroke-width="3"/><path d="m241 129 12-7 15 9-12 7Z" fill="#174e7f" stroke="#386e96"/><path d="m244 125 0-13 15 8v13" fill="#d7f5ff" stroke="#174e7f" stroke-width="2"/>
+</g>
+<g transform="translate(259 308) rotate(-5 93 35)" filter="url(#sh)"><rect width="170" height="64" rx="6" fill="url(#frame)" stroke="#245b85"/><rect x="4" y="4" width="162" height="18" rx="3" fill="url(#bar)" stroke="#8bb6d2"/><text x="11" y="17" font-family="monospace" font-weight="bold" font-size="9" fill="#143d67">SMARTKOS / HOME</text><circle cx="20" cy="42" r="6" fill="#0c8fb9" stroke="white"/><text x="33" y="46" font-family="Arial,sans-serif" font-weight="bold" font-size="14" fill="#133d67">Life, organized.</text></g>
+<path d="m74 335 8 15 15 8-15 8-8 15-8-15-15-8 15-8Z" fill="#fff" stroke="#62b4d8"/>
+</svg>

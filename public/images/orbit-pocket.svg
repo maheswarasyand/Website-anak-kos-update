@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="440" viewBox="0 0 520 440" fill="none">
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fdff"/><stop offset=".17" stop-color="#a6c6e8"/><stop offset=".34" stop-color="#f5fdff"/><stop offset=".54" stop-color="#618ec5"/><stop offset=".72" stop-color="#dcefff"/><stop offset="1" stop-color="#6a9ad5"/></linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".27" stop-color="#c3d9f3"/><stop offset=".65" stop-color="#ecf6ff"/><stop offset="1" stop-color="#83b4e8"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#052c75"/><stop offset=".6" stop-color="#1857ba"/><stop offset="1" stop-color="#74c8f4"/></linearGradient>
+ <radialGradient id="orb" cx=".28" cy=".19" r=".83"><stop stop-color="#fff"/><stop offset=".2" stop-color="#c3edff"/><stop offset=".5" stop-color="#639edf"/><stop offset=".78" stop-color="#17478f"/><stop offset="1" stop-color="#a0ccef"/></radialGradient>
+ <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#d2f2ff"/><stop offset=".52" stop-color="#2870ba"/><stop offset=".74" stop-color="#b4dafa"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <pattern id="scan" width="6" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h6" stroke="#eaf7ff" stroke-opacity=".15" stroke-width="1"/></pattern>
+ <pattern id="screenGrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" stroke="#b4e4ff" stroke-opacity=".17"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="170%" height="175%"><feDropShadow dx="0" dy="13" stdDeviation="9" flood-color="#002456" flood-opacity=".48"/></filter>
+</defs>
+<!-- Floating orbital path behind the object, decorative only. -->
+<ellipse cx="268" cy="226" rx="219" ry="94" transform="rotate(-28 268 226)" stroke="#ccedff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="9 12"/>
+<ellipse cx="267" cy="227" rx="218" ry="97" transform="rotate(29 267 227)" stroke="#90c9f4" stroke-opacity=".32"/>
+<g transform="translate(110 28) rotate(10 158 194)" filter="url(#shadow)">
+ <!-- Molded shell with metallic beveled rim -->
+ <rect x="8" y="4" width="290" height="376" rx="45" fill="#1d4985" stroke="#aedbff" stroke-width="2"/>
+ <rect x="1" y="0" width="285" height="366" rx="43" fill="url(#metal)" stroke="#f5fdff" stroke-width="2"/>
+ <rect x="11" y="10" width="265" height="346" rx="35" fill="url(#face)" stroke="#7299c5" stroke-width="1.5"/>
+ <path d="M47 17h188" stroke="white" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+ <g fill="#174e96"><circle cx="30" cy="29" r="3"/><circle cx="39" cy="29" r="3"/><circle cx="48" cy="29" r="3"/></g>
+ <text x="145" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="800" font-style="italic" letter-spacing="2" fill="#174880">SMARTKOS / POCKET</text>
+ <!-- screen -->
+ <rect x="23" y="44" width="241" height="183" rx="19" fill="#133b72" stroke="#fff" stroke-width="2"/>
+ <rect x="29" y="50" width="229" height="171" rx="15" fill="url(#screen)"/>
+ <rect x="29" y="50" width="229" height="171" rx="15" fill="url(#screenGrid)"/>
+ <path d="M42 66h15m-7-7v14M238 194h10m-5-5v10" stroke="#c8eeff" stroke-width="1.5"/>
+ <circle cx="148" cy="129" r="58" fill="url(#orb)" stroke="#bceaff" stroke-width="1.4"/>
+ <ellipse cx="148" cy="129" rx="81" ry="26" transform="rotate(-29 148 129)" stroke="#a4d6ff" stroke-width="7" opacity=".9"/>
+ <ellipse cx="148" cy="129" rx="81" ry="26" transform="rotate(-29 148 129)" stroke="#f6fcff" stroke-width="2"/>
+ <path d="M148 64Q161 109 207 129Q161 144 148 193Q136 146 89 129Q136 113 148 64Z" fill="url(#spark)" stroke="#dcf3ff" stroke-width="1.3"/>
+ <circle cx="148" cy="129" r="4" fill="white"/>
+ <rect x="29" y="50" width="229" height="171" rx="15" fill="url(#scan)"/>
+ <text x="43" y="210" font-family="monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#d9f4ff">DAILY MODE</text>
+ <path d="M223 206h22v5h-22zM225 204v-3m6 3v-6m6 6v-9m6 9v-12" stroke="#d5edff" stroke-width="1.6"/>
+ <!-- Retro jog wheel, tactile molded controls -->
+ <circle cx="143" cy="287" r="49" fill="#8baed8" stroke="#7b9dc4" stroke-width="1.5"/>
+ <circle cx="143" cy="285" r="47" fill="url(#metal)" stroke="white" stroke-width="2"/>
+ <circle cx="143" cy="285" r="22" fill="#cbe7ff" stroke="#6a98ce" stroke-width="1.5"/>
+ <circle cx="143" cy="285" r="18" fill="#1e63b9" stroke="#d6eeff" stroke-width="1.5"/>
+ <path d="M136 285l5 5 9-12" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M138 248l5-5 5 5m-5 72v-7m-32-33-5 5 5 5m64-10 5 5-5 5" stroke="#174e8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="34" y="261" width="38" height="24" rx="12" fill="url(#metal)" stroke="#739bc7"/>
+ <rect x="215" y="261" width="38" height="24" rx="12" fill="url(#metal)" stroke="#739bc7"/>
+ <path d="M48 273h10m171 0h10m-5-5v10" stroke="#205b9f" stroke-width="2" stroke-linecap="round"/>
+ <g stroke="#577fa9" stroke-width="2" stroke-linecap="round"><path d="M111 344h64M121 350h44"/></g>
+ <path d="M274 92h8v36h-8" stroke="#7ba0d1" stroke-width="3"/>
+</g>
+<!-- Chrome glints outside the pocket device. -->
+<g fill="url(#spark)" stroke="#edf9ff" stroke-width="1"><path d="M73 86Q82 114 109 122Q82 130 73 158Q65 131 37 122Q65 114 73 86Z"/><path d="M435 272Q442 296 465 303Q442 311 435 334Q427 312 403 303Q428 296 435 272Z"/><path d="M433 37Q437 51 452 55Q437 60 433 75Q428 60 414 55Q428 51 433 37Z"/></g>
+<g stroke="#e0f3ff" stroke-width="2" opacity=".8"><path d="M36 267h24m-12-12v24M456 143h28m-14-14v28M81 363h20m-10-10v20"/></g>
+</svg>
