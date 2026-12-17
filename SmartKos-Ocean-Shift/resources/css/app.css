@@ -1,0 +1,291 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Palet mengikuti logo SmartKos: biru navy, cyan, hijau, dan oranye. */
+    --color-indigo-50: #eef5ff;
+    --color-indigo-100: #dbe9ff;
+    --color-indigo-200: #bad5ff;
+    --color-indigo-300: #8bb8fb;
+    --color-indigo-400: #4f8ff0;
+    --color-indigo-500: #087fc5;
+    --color-indigo-600: #0065ad;
+    --color-indigo-700: #034d88;
+    --color-indigo-800: #0d3678;
+    --color-indigo-900: #07305b;
+    --color-indigo-950: #071a3d;
+
+    --color-violet-50: #ecfaff;
+    --color-violet-100: #d0f1fd;
+    --color-violet-200: #a5e4fa;
+    --color-violet-300: #67d0f3;
+    --color-violet-400: #25b6ea;
+    --color-violet-500: #00a3cf;
+    --color-violet-600: #007da8;
+    --color-violet-700: #076695;
+    --color-violet-800: #0b5278;
+    --color-violet-900: #0d4463;
+}
+
+@layer base {
+    [x-cloak] {
+        display: none !important;
+    }
+
+    :focus-visible {
+        outline: 2px solid #1553b8;
+        outline-offset: 2px;
+    }
+
+    ::selection {
+        background: rgba(21, 83, 184, 0.2);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer components {
+    .card {
+        @apply rounded-2xl border border-slate-200/80 bg-white shadow-sm;
+    }
+
+    .card-pad {
+        @apply p-5 sm:p-6;
+    }
+
+    .card-hover {
+        @apply transition duration-200 hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md;
+    }
+
+    .btn-primary {
+        @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 px-4 py-2 text-sm font-semibold text-white shadow-[0_6px_16px_rgba(21,83,184,0.28)] transition hover:brightness-110 hover:shadow-[0_8px_22px_rgba(21,83,184,0.36)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 disabled:pointer-events-none disabled:opacity-60;
+    }
+
+    .btn-secondary {
+        @apply inline-flex min-h-9 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 shadow-sm transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 disabled:pointer-events-none disabled:opacity-60;
+    }
+
+    .btn-danger {
+        @apply inline-flex min-h-9 items-center justify-center gap-2 rounded-xl border border-rose-200 bg-white px-3 py-1.5 text-sm font-medium text-rose-700 shadow-sm transition hover:bg-rose-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600 disabled:pointer-events-none disabled:opacity-60;
+    }
+
+    .btn-sm {
+        @apply min-h-8 px-2.5 py-1 text-xs;
+    }
+
+    .nav-link {
+        @apply relative flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-indigo-100/80 transition hover:bg-white/10 hover:text-white;
+    }
+
+    .nav-link-active {
+        @apply bg-white/[0.13] text-white ring-1 ring-inset ring-white/15;
+    }
+
+    .nav-link-active svg {
+        color: #67d0f3;
+    }
+
+    .nav-link-active::before {
+        content: '';
+        position: absolute;
+        left: -0.75rem;
+        top: 22%;
+        bottom: 22%;
+        width: 3px;
+        border-radius: 0 3px 3px 0;
+        background: linear-gradient(180deg, #25b6ea, #1fa971);
+    }
+
+    .brand-gradient {
+        background-image: linear-gradient(135deg, #0a9fdc 0%, #1553b8 55%, #1fa971 100%);
+    }
+
+    .brand-text {
+        background-image: linear-gradient(90deg, #1553b8, #0a9fdc 60%, #1fa971);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .auth-art {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        color: #fff;
+        background: linear-gradient(160deg, #071a3d 0%, #0f4494 55%, #0a9fdc 100%);
+    }
+
+    .auth-art::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        opacity: 0.08;
+        background-image:
+            linear-gradient(rgba(255, 255, 255, 0.8) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.8) 1px, transparent 1px);
+        background-size: 36px 36px;
+    }
+
+    .app-body {
+        background:
+            radial-gradient(1100px 480px at 88% -8%, rgba(10, 159, 220, 0.12), transparent 60%),
+            radial-gradient(900px 480px at -8% 0%, rgba(21, 83, 184, 0.09), transparent 60%),
+            #f5f8fd;
+    }
+
+    .btn-ghost {
+        @apply inline-flex min-h-9 items-center justify-center gap-2 rounded-xl px-3 py-1.5 text-sm font-medium text-slate-700 transition hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 disabled:pointer-events-none disabled:opacity-60;
+    }
+
+    .section-title {
+        @apply text-base font-semibold text-slate-900;
+    }
+
+    .section-sub {
+        @apply mt-0.5 text-xs text-slate-500;
+    }
+
+    .animate-fade-in {
+        animation: fade-in 220ms ease-out both;
+    }
+
+    .hero-kos {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        border-radius: 1.5rem;
+        color: #fff;
+        background: linear-gradient(135deg, #071a3d 0%, #0f4494 55%, #0a9fdc 100%);
+        box-shadow: 0 18px 40px rgba(11, 58, 130, 0.25);
+    }
+
+    .hero-kos::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        opacity: 0.07;
+        background-image:
+            linear-gradient(rgba(255, 255, 255, 0.7) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.7) 1px, transparent 1px);
+        background-size: 32px 32px;
+    }
+
+    .hero-orb {
+        position: absolute;
+        z-index: -1;
+        border-radius: 9999px;
+        filter: blur(48px);
+        pointer-events: none;
+        animation: drift 18s ease-in-out infinite alternate;
+    }
+
+    .kostbot-panel {
+        height: min(34rem, calc(100dvh - 8rem));
+    }
+
+    .kostbot-scroll {
+        @apply min-h-0;
+    }
+
+    .kostbot-dot {
+        animation: kostbot-bounce 1.1s ease-in-out infinite;
+    }
+
+    .badge-neutral {
+        @apply inline-flex items-center rounded-full border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600;
+    }
+
+    .badge-info {
+        @apply inline-flex items-center rounded-full border border-indigo-100 bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700;
+    }
+
+    .badge-success {
+        @apply inline-flex items-center rounded-full border border-emerald-100 bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700;
+    }
+
+    .badge-warning {
+        @apply inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-700;
+    }
+
+    .badge-danger {
+        @apply inline-flex items-center rounded-full border border-rose-200 bg-rose-50 px-2.5 py-1 text-xs font-semibold text-rose-700;
+    }
+
+    .label {
+        @apply mb-1.5 block text-sm font-medium text-slate-700;
+    }
+
+    .input {
+        @apply block w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-800 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-indigo-400 focus:ring-4 focus:ring-indigo-100;
+    }
+
+    .error {
+        @apply mt-1.5 text-xs font-medium text-rose-600;
+    }
+
+    .animate-slide-up {
+        animation: slide-up 180ms ease-out both;
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes drift {
+    to {
+        transform: translate3d(2rem, -1.5rem, 0) scale(1.08);
+    }
+}
+
+@keyframes kostbot-bounce {
+    0%,
+    60%,
+    100% {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+
+    30% {
+        transform: translateY(-4px);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-orb,
+    .kostbot-dot,
+    .animate-fade-in,
+    .animate-slide-up {
+        animation: none;
+    }
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(0.5rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
