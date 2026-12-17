@@ -1,0 +1,2 @@
+@props(['group','title','subtitle','icon'])
+<header class="cp-heading"><div class="cp-heading-art" aria-hidden="true"><x-ui-icon :name="$icon" size="28" /></div><div class="cp-heading-copy"><p>{{ $group }}</p><h2>{{ $title }}</h2><span>{{ $subtitle }}</span></div><a href="{{ route(auth()->check() ? 'dashboard' : 'home') }}" wire:navigate class="cp-home-link"><span class="club-back-icon"><x-ui-icon name="arrow-left" size="19" /></span><span>Beranda</span></a></header>
