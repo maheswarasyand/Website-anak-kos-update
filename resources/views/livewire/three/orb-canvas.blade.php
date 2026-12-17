@@ -15,7 +15,7 @@
         <div class="pointer-events-none absolute -bottom-16 -left-16 w-64 h-64 rounded-full bg-violet-500/20 blur-3xl">
         </div>
 
-        @if (!$slot->isEmpty())
+        @if ($slot->has('default'))
             <div class="relative z-10 p-6 h-full flex flex-col justify-between pointer-events-none">
                 {{ $slot }}
             </div>

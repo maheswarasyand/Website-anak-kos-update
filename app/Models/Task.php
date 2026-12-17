@@ -32,6 +32,24 @@ class Task extends Model
         return $this->belongsTo(User::class);
     }
 
+    public function getPriorityLabelAttribute(): string
+    {
+        return match ($this->priority) {
+            'low' => 'Rendah',
+            'high' => 'Tinggi',
+            default => 'Sedang',
+        };
+    }
+
+    public function getStatusLabelAttribute(): string
+    {
+        return match ($this->status) {
+            'in_progress' => 'Dikerjakan',
+            'completed' => 'Selesai',
+            default => 'Menunggu',
+        };
+    }
+
     public function scopePending($query)
     {
         return $query->where('status', 'pending');

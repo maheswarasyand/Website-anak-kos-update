@@ -47,15 +47,15 @@
                             <div>
                                 <label class="label">Prioritas</label>
                                 <select wire:model="priority" class="input">
-                                    <option value="low">Low</option>
-                                    <option value="medium">Medium</option>
-                                    <option value="high">High</option>
+                                    <option value="low">Rendah</option>
+                                    <option value="medium">Sedang</option>
+                                    <option value="high">Tinggi</option>
                                 </select>
                             </div>
                             <div>
                                 <label class="label">Status</label>
                                 <select wire:model="status" class="input">
-                                    <option value="pending">Pending</option>
+                                    <option value="pending">Menunggu</option>
                                     <option value="in_progress">Dikerjakan</option>
                                     <option value="completed">Selesai</option>
                                 </select>
@@ -63,7 +63,7 @@
                         </div>
 
                         <div>
-                            <label class="label">Deadline (opsional)</label>
+                            <label class="label">Tenggat {{ $is_recurring ? '(wajib untuk perulangan)' : '(opsional)' }}</label>
                             <input type="datetime-local" wire:model="due_date" class="input">
                             @error('due_date')
                                 <p class="error">{{ $message }}</p>
@@ -74,13 +74,14 @@
                             <input type="checkbox" id="is_recurring" wire:model.live="is_recurring"
                                 class="w-4 h-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
                             <label for="is_recurring" class="text-sm text-slate-700 cursor-pointer flex-1">
-                                Tugas berulang?
+                                Ulangi tugas setelah selesai
                             </label>
                         </div>
 
                         @if ($is_recurring)
+                            <p class="text-xs text-slate-500">Saat ditandai selesai, tugas berikutnya dibuat otomatis dengan tenggat baru.</p>
                             <div>
-                                <label class="label">Tipe Perulangan</label>
+                                <label class="label">Frekuensi perulangan</label>
                                 <select wire:model="recurrence_type" class="input">
                                     <option value="">Pilih tipe…</option>
                                     <option value="daily">Harian</option>

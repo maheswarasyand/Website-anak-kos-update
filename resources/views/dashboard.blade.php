@@ -15,9 +15,9 @@
             <div class="card card-pad overflow-hidden">
                 <div class="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
                     <div class="max-w-xl">
-                        <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#6C63FF]">SmartKos overview</p>
+                        <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#1553B8]">SmartKos overview</p>
                         <h2 class="mt-3 text-3xl font-bold tracking-[-0.05em] text-slate-900 sm:text-4xl">
-                            Hi, {{ auth()->user()->name ?? 'there' }} 👋
+                            Hi, {{ auth()->user()->name ?? 'there' }}
                         </h2>
                         <p class="mt-3 max-w-md text-sm leading-6 text-slate-500">
                             Your home essentials, budget, tasks, and schedule are all in one streamlined workspace.
@@ -44,7 +44,7 @@
                         </h3>
                     </div>
                     <div
-                        class="grid h-11 w-11 place-items-center rounded-xl bg-[#6C63FF]/10 text-[#6C63FF] ring-1 ring-[#6C63FF]/10">
+                        class="grid h-11 w-11 place-items-center rounded-xl bg-[#1553B8]/10 text-[#1553B8] ring-1 ring-[#1553B8]/10">
                         <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round"
                                 d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -58,7 +58,7 @@
                         <span class="font-semibold text-slate-700">{{ round($budgetProgress) }}%</span>
                     </div>
                     <div class="h-2.5 overflow-hidden rounded-full bg-slate-100">
-                        <div class="h-full rounded-full bg-gradient-to-r from-[#6C63FF] to-[#8B83FF] transition-all duration-300"
+                        <div class="h-full rounded-full bg-gradient-to-r from-[#1553B8] to-[#0A9FDC] transition-all duration-300"
                             style="width: {{ $budgetProgress }}%"></div>
                     </div>
                     <div class="mt-4 flex items-center justify-between text-sm">
@@ -102,7 +102,7 @@
                                 {{ number_format($spentValue, 0, ',', '.') }}</span>
                         </div>
                         <div class="h-2.5 overflow-hidden rounded-full bg-slate-100">
-                            <div class="h-full rounded-full bg-gradient-to-r from-[#6C63FF] to-[#8B83FF]"
+                            <div class="h-full rounded-full bg-gradient-to-r from-[#1553B8] to-[#0A9FDC]"
                                 style="width: {{ min(100, $budgetProgress) }}%"></div>
                         </div>
                     </div>
@@ -159,13 +159,13 @@
                         <h3 class="mt-1 text-xl font-semibold text-slate-900">Today’s schedule</h3>
                     </div>
                     <a href="{{ route('schedules.index') }}" wire:navigate
-                        class="text-sm font-semibold text-[#6C63FF] hover:text-[#5d53ef]">See all</a>
+                        class="text-sm font-semibold text-[#1553B8] hover:text-[#5d53ef]">See all</a>
                 </div>
 
                 @forelse ($todaySchedules as $schedule)
                     <div
                         class="mb-3 flex items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/80 p-3 last:mb-0">
-                        <div class="mt-1 h-9 w-1.5 rounded-full bg-gradient-to-b from-[#6C63FF] to-[#8B83FF]"></div>
+                        <div class="mt-1 h-9 w-1.5 rounded-full bg-gradient-to-b from-[#1553B8] to-[#0A9FDC]"></div>
                         <div class="min-w-0 flex-1">
                             <p class="text-sm font-semibold text-slate-800">{{ $schedule->title }}</p>
                             <p class="mt-1 text-xs text-slate-500">{{ $schedule->start_time?->format('H:i') ?? '--:--' }} ·
@@ -190,7 +190,7 @@
                 @forelse ($upcomingReminders as $reminder)
                     <div
                         class="mb-3 flex items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/80 p-3 last:mb-0">
-                        <div class="grid h-9 w-9 place-items-center rounded-lg bg-[#6C63FF]/10 text-[#6C63FF]">
+                        <div class="grid h-9 w-9 place-items-center rounded-lg bg-[#1553B8]/10 text-[#1553B8]">
                             <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round"

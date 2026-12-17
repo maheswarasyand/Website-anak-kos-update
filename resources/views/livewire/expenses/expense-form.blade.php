@@ -23,8 +23,8 @@
 
                     <form wire:submit="save" class="space-y-4">
                         <div>
-                            <label class="label">Budget Periode</label>
-                            <select wire:model="budget_id" class="input">
+                            <label class="label">Periode anggaran</label>
+                            <select wire:model.live="budget_id" class="input">
                                 <option value="">Pilih periode…</option>
                                 @foreach ($allBudgets as $b)
                                     <option value="{{ $b->id }}">
@@ -42,8 +42,8 @@
                             <div>
                                 <label class="label">Kategori</label>
                                 <select wire:model="category" class="input">
-                                    @foreach ($categories as $c)
-                                        <option value="{{ $c }}">{{ $c }}</option>
+                                    @foreach (array_unique([...$categories, $category]) as $c)
+                                        <option value="{{ $c }}">{{ ['Food'=>'Makan & minum','Transport'=>'Transportasi','Utilities'=>'Tagihan','Household'=>'Kebutuhan kos','Education'=>'Pendidikan','Health'=>'Kesehatan','Other'=>'Lainnya'][$c] ?? $c }}</option>
                                     @endforeach
                                 </select>
                                 @error('category')
@@ -64,8 +64,8 @@
                             <div class="relative">
                                 <span
                                     class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm">Rp</span>
-                                <input type="number" wire:model="amount" class="input pl-10" min="0"
-                                    step="500" placeholder="0">
+                                <input type="text" inputmode="numeric" wire:model="amount" class="input pl-10"
+                                    placeholder="25.000">
                             </div>
                             @error('amount')
                                 <p class="error">{{ $message }}</p>

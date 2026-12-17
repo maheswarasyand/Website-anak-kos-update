@@ -13,9 +13,10 @@ return new class extends Migration
     {
         Schema::create('expenses', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('user_id')->constrained()->cascadeOnDelete();
             $table->foreignId('budget_id')->constrained()->cascadeOnDelete();
             $table->string('category', 50);
-            $table->string('description', 255)->nullable();
+            $table->text('description')->nullable();
             $table->decimal('amount', 12, 2);
             $table->date('expense_date');
             $table->timestamp('created_at')->nullable();

@@ -27,6 +27,7 @@ class ShoppingItem extends Model
         'estimated_price' => 'decimal:2',
         'is_purchased' => 'boolean',
         'created_at' => 'datetime',
+        'stock_added_at' => 'datetime',
     ];
 
     public function shoppingList(): BelongsTo

@@ -8,8 +8,8 @@
 
                     {{-- Header image --}}
                     <div class="aspect-[16/7] bg-gradient-to-br from-indigo-500 via-violet-500 to-pink-500 relative">
-                        @if ($recipe->image_url)
-                            <img src="{{ $recipe->image_url }}" alt="{{ $recipe->title }}"
+                        @if ($recipe->image_display_url)
+                            <img src="{{ $recipe->image_display_url }}" alt="{{ $recipe->title }}"
                                 class="w-full h-full object-cover">
                         @endif
                         <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
@@ -29,7 +29,7 @@
 
                         <div class="flex flex-wrap gap-2 mt-4">
                             <span class="badge-info">⏱ {{ $recipe->cooking_time }} menit</span>
-                            <span class="badge-neutral">💰 Rp
+                            <span class="badge-neutral">Rp
                                 {{ number_format($recipe->estimated_cost, 0, ',', '.') }}</span>
                             @php
                                 $diffMap = ['easy' => 'Mudah', 'medium' => 'Sedang', 'hard' => 'Sulit'];
@@ -39,7 +39,7 @@
                                     'hard' => 'badge-danger',
                                 };
                             @endphp
-                            <span class="{{ $diffClass }}">🎯 {{ $diffMap[$recipe->difficulty] }}</span>
+                            <span class="{{ $diffClass }}">{{ $diffMap[$recipe->difficulty] }}</span>
                         </div>
 
                         {{-- Ingredients --}}
@@ -72,15 +72,7 @@
                             </div>
                         @endif
 
-                        {{-- Actions --}}
-                        <div class="mt-8 pt-5 border-t border-slate-100 flex gap-2">
-                            <button class="btn-primary">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
-                                </svg>
-                                Tambah ke Daftar Belanja
-                            </button>
+                        <div class="mt-8 flex justify-end border-t border-slate-100 pt-5">
                             <button wire:click="closeDetail" class="btn-secondary">Tutup</button>
                         </div>
                     </div>

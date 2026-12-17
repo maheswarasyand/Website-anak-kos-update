@@ -22,19 +22,47 @@
                     </div>
 
                     <form wire:submit="save" class="space-y-4">
-                        <div>
-                            <label class="label">Bahan</label>
-                            <select wire:model="ingredient_id" class="input">
-                                <option value="">Pilih bahan…</option>
-                                @foreach ($ingredients as $ing)
-                                    <option value="{{ $ing->id }}">{{ $ing->name }} ({{ $ing->unit }})
-                                    </option>
-                                @endforeach
-                            </select>
-                            @error('ingredient_id')
-                                <p class="error">{{ $message }}</p>
-                            @enderror
-                        </div>
+                        @if ($addingIngredient)
+                            <div class="grid gap-3 sm:grid-cols-2">
+                                <div>
+                                    <label class="label" for="new-ingredient-name">Nama bahan</label>
+                                    <input id="new-ingredient-name" type="text" wire:model="new_ingredient_name"
+                                        class="input" placeholder="Contoh: Beras" maxlength="100">
+                                    @error('new_ingredient_name')
+                                        <p class="error">{{ $message }}</p>
+                                    @enderror
+                                </div>
+                                <div>
+                                    <label class="label" for="new-ingredient-unit">Satuan</label>
+                                    <input id="new-ingredient-unit" type="text" wire:model="new_ingredient_unit"
+                                        class="input" placeholder="kg, bungkus, botol" maxlength="30">
+                                    @error('new_ingredient_unit')
+                                        <p class="error">{{ $message }}</p>
+                                    @enderror
+                                </div>
+                            </div>
+                            <button type="button" wire:click="$set('addingIngredient', false)"
+                                class="text-sm font-medium text-indigo-600 hover:text-indigo-700">
+                                Pilih bahan yang sudah ada
+                            </button>
+                        @else
+                            <div>
+                                <label class="label" for="inventory-ingredient">Bahan</label>
+                                <select id="inventory-ingredient" wire:model="ingredient_id" class="input">
+                                    <option value="">Pilih bahan...</option>
+                                    @foreach ($ingredients as $ing)
+                                        <option value="{{ $ing->id }}">{{ $ing->name }} ({{ $ing->unit }})</option>
+                                    @endforeach
+                                </select>
+                                @error('ingredient_id')
+                                    <p class="error">{{ $message }}</p>
+                                @enderror
+                                <button type="button" wire:click="$set('addingIngredient', true)"
+                                    class="mt-2 text-sm font-medium text-indigo-600 hover:text-indigo-700">
+                                    + Tambahkan bahan baru
+                                </button>
+                            </div>
+                        @endif
 
                         <div class="grid grid-cols-2 gap-3">
                             <div>

@@ -12,7 +12,7 @@ class ChatMessage extends Model
 
     public $timestamps = false;
 
-    protected $fillable = ['session_id', 'sender', 'message'];
+    protected $fillable = ['session_id', 'sender', 'message', 'created_at'];
 
     protected $casts = ['created_at' => 'datetime'];
 

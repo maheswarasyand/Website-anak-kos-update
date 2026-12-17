@@ -50,8 +50,8 @@
                             <div class="relative">
                                 <span
                                     class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm">Rp</span>
-                                <input type="number" wire:model="total_budget" class="input pl-10" min="0"
-                                    step="1000" placeholder="0">
+                                <input type="text" inputmode="numeric" wire:model="total_budget" class="input pl-10"
+                                    placeholder="1.000.000">
                             </div>
                             @error('total_budget')
                                 <p class="error">{{ $message }}</p>
@@ -63,8 +63,8 @@
                             <div class="relative">
                                 <span
                                     class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm">Rp</span>
-                                <input type="number" wire:model="saving_target" class="input pl-10" min="0"
-                                    step="1000" placeholder="0">
+                                <input type="text" inputmode="numeric" wire:model="saving_target" class="input pl-10"
+                                    placeholder="500.000">
                             </div>
                             @error('saving_target')
                                 <p class="error">{{ $message }}</p>
